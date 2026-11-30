@@ -2,7 +2,6 @@ package DataStructures;
 
 @SuppressWarnings("unchecked")
 public class CircularQueue<T extends Comparable<T>> {
-    //TODO
     protected T queue[];
     protected int front;
     protected int rear;

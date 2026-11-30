@@ -1,14 +1,13 @@
 package DataStructures;
 
 public class CircularDeque<T extends Comparable<T>> extends CircularQueue<T> {
-    //todo
     public CircularDeque() {
         super();
     }
 
     public void enqueueFront(T element) {
         if (size == capacity) {
-            resize(size*2);
+            super.resize(size*2);
         }
         front = (front - 1 + capacity) % capacity;
         queue[front] = element;
