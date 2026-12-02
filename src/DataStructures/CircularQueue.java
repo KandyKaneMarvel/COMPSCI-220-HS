@@ -1,7 +1,9 @@
 package DataStructures;
 
+import java.util.Iterator;
+
 @SuppressWarnings("unchecked")
-public class CircularQueue<T extends Comparable<T>> {
+public class CircularQueue<T extends Comparable<T>> implements Iterable<T> {
     protected T queue[];
     protected int front;
     protected int rear;
@@ -60,5 +62,17 @@ public class CircularQueue<T extends Comparable<T>> {
         capacity = newCapacity;
         front = 0;
         rear = size;
+    }
+
+    public Iterator<T> iterator() {
+        return new Iterator<>() {
+            public boolean hasNext() {
+                return peek() != null;
+            }
+
+            public T next() {
+                return dequeue();
+            }
+        };
     }
 }

@@ -22,8 +22,14 @@ public class pelican52_6 {
                     list.enqueueFront(list.dequeueRear());
                 }
 
-                for (var character : list) {
-                    System.out.print(character);
+                tempList = new String[list.size()];
+                int count = 0;
+                for (String character : list) {
+                    tempList[count++] = character;
+                }
+
+                for (int x = tempList.length - 1; x >= 0; x--) {
+                    System.out.print(tempList[x]);
                 }
                 System.out.println();
             }
@@ -33,3 +39,8 @@ public class pelican52_6 {
         }
     }
 }
+/*
+.85  VIGN 14.82  MOT 26.27  JDSU 1.95  PAGE .94  MCLL .32  DELL 29
+ IBM 12.66  COK 11.86  AL 22.00  VSSL 22.80  CCC 18.22 
+P 23.27  CSCO 19.86  ZW 12.75  BTDF 22.96  UUJ 11.01  H
+*/

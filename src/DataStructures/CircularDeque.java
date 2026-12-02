@@ -41,4 +41,16 @@ public class CircularDeque<T extends Comparable<T>> extends CircularQueue<T> {
     public T peekRear() {
         return queue[rear];
     }
+
+    public Iterator<T> iterator() {
+        return new Iterator<>() {
+            public boolean hasNext() {
+                return peek() != null;
+            }
+
+            public T next() {
+                return dequeue();
+            }
+        };
+    }
 }
