@@ -1,13 +1,5 @@
 This file is soley for me, it's my check list of assignments and lectures.
 
-Due November 13th:
-1. Prog1071hStackFromQueue
-2. MSOE 2007 #6
-
-Due November 27th:
-1. Deque Lab
-2. Pelican 52-6 CircularDeque (implement and extend CircularQueue)
-
 Due December 4th:
 1. Prog1060hQueue (use built-in Queue or yours)
 2. Prog602bQueue
